@@ -1,7 +1,12 @@
 import base64, io, json, re
+from pathlib import Path
 from PIL import Image
 
-W = '/home/claude/work'
+ROOT = Path(__file__).resolve().parent.parent
+BUILD = ROOT / 'build'
+PAGES = BUILD / 'pages'
+ASSETS = ROOT / 'assets'
+FONTS = ASSETS / 'fonts'
 
 def img64(path, maxw=180, fmt='PNG'):
     im = Image.open(path).convert('RGB')
@@ -15,17 +20,16 @@ def font64(p):
     return base64.b64encode(open(p, 'rb').read()).decode()
 
 def ic(name, h=38):
-    return f'<img class="ic" style="height:{h}px" src="{img64(f"{W}/icons/{name}.png", 340)}">'
+    return f'<img class="ic" style="height:{h}px" src="{img64(ASSETS / "icons" / f"{name}.png", 340)}">'
 
 def tile(name, w=320):
-    return img64(f'{W}/tiles/{name}.png', w, 'JPEG')
+    return img64(ASSETS / 'tiles' / f'{name}.png', w, 'JPEG')
 
-FS = W + '/node_modules/@fontsource'
 fonts = f"""
-@font-face{{font-family:Rye;src:url(data:font/woff2;base64,{font64(FS+'/rye/files/rye-latin-400-normal.woff2')}) format('woff2')}}
-@font-face{{font-family:RC;font-weight:400;src:url(data:font/woff2;base64,{font64(FS+'/roboto-condensed/files/roboto-condensed-latin-400-normal.woff2')}) format('woff2')}}
-@font-face{{font-family:RC;font-weight:700;src:url(data:font/woff2;base64,{font64(FS+'/roboto-condensed/files/roboto-condensed-latin-700-normal.woff2')}) format('woff2')}}
-@font-face{{font-family:RC;font-style:italic;src:url(data:font/woff2;base64,{font64(FS+'/roboto-condensed/files/roboto-condensed-latin-400-italic.woff2')}) format('woff2')}}
+@font-face{{font-family:Rye;src:url(data:font/woff2;base64,{font64(FONTS / 'rye-latin-400-normal.woff2')}) format('woff2')}}
+@font-face{{font-family:RC;font-weight:400;src:url(data:font/woff2;base64,{font64(FONTS / 'roboto-condensed-latin-400-normal.woff2')}) format('woff2')}}
+@font-face{{font-family:RC;font-weight:700;src:url(data:font/woff2;base64,{font64(FONTS / 'roboto-condensed-latin-700-normal.woff2')}) format('woff2')}}
+@font-face{{font-family:RC;font-style:italic;src:url(data:font/woff2;base64,{font64(FONTS / 'roboto-condensed-latin-400-italic.woff2')}) format('woff2')}}
 """
 
 css = """
@@ -78,7 +82,7 @@ tr+tr td{border-top:1px solid #eadcc2}
 .p3 .bar{margin:8px 0 4px}
 """
 
-N = json.load(open(W + '/content.json'))
+N = json.load(open(BUILD / 'content.json'))
 
 def tile_html(t):
     acts = t['acts']
@@ -87,12 +91,12 @@ def tile_html(t):
 
 def icons(s):
     s = re.sub(r'\{\{ic:([a-z0-9_]+)(?::(\d+))?\}\}', lambda m: ic(m.group(1), int(m.group(2) or 38)), s)
-    s = re.sub(r'\{\{p3:([a-z0-9_]+):(\d+)\}\}', lambda m: f'<img class="p3i" style="height:{m.group(2)}px" src="{img64(f"{W}/p3/{m.group(1)}.png", 260, "JPEG")}">', s)
+    s = re.sub(r'\{\{p3:([a-z0-9_]+):(\d+)\}\}', lambda m: f'<img class="p3i" style="height:{m.group(2)}px" src="{img64(ASSETS / "reference-images" / f"{m.group(1)}.png", 260, "JPEG")}">', s)
     return s.replace('{{anat}}', tile('p2_03', 420))
 
-p1 = icons(open(W + '/page1.html').read())
-p2 = icons(open(W + '/page2a.html').read())
-p2b = icons(open(W + '/page2b.html').read())
+p1 = icons(open(PAGES / 'page1.html').read())
+p2 = icons(open(PAGES / 'page2a.html').read())
+p2b = icons(open(PAGES / 'page2b.html').read())
 neutral = ''.join(tile_html(t) for t in N['neutral'])
 priv = ''.join(tile_html(a) + tile_html(b) for a, b in zip(N['a'], N['b']))
 half_a = ''.join(tile_html(a) + tile_html(b) for a, b in zip(N['a'][:5], N['b'][:5]))
@@ -126,8 +130,8 @@ p3 = f"""
 </div></div>
 <div class="foot">Building text and art from the official Second Edition Appendix (eggertspiele / Plan B Games)</div>
 </div>"""
-p4 = icons(open(W + '/page4.html').read())
+p4 = icons(open(PAGES / 'page4.html').read())
 
 html = f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{fonts}{css}</style></head><body>{p1}{p2}{p2b}{p4}{p3}</body></html>"
-open(W + '/aid.html', 'w').write(html)
+open(BUILD / 'aid.html', 'w').write(html)
 print('html bytes', len(html))

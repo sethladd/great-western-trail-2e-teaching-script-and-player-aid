@@ -1,0 +1,81 @@
+LICENSE & ATTRIBUTION
+=====================
+
+1. Original Material — Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+-------------------------------------------------------------------------------------------------
+
+Copyright (c) 2026 Seth Ladd
+
+All original material created for this repository — including original writing,
+rules summaries, layout and formatting, HTML/CSS templates, build and cropping
+scripts (`build/*.py`, `build/pages/`, `build/*.json`), build notes
+(`notes/build-notes.md`), the teaching script
+(`output/Teaching Script - Great Western Trail 2e (3 players).md`), and
+`README.md` — is licensed under the Creative Commons Attribution-NonCommercial
+4.0 International License (CC BY-NC 4.0).
+
+Under this license, you are free to:
+- Share — copy and redistribute the original material in any medium or format.
+- Adapt — remix, transform, and build upon the original material.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+- NonCommercial — You may not use the material for commercial purposes.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+License deed: https://creativecommons.org/licenses/by-nc/4.0/
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Note: Generated composite outputs (`build/aid.html` and
+`output/Great Western Trail 2e - Player Aid (3p, 6 pages).pdf`) incorporate
+publisher-owned game artwork, icons, and rules excerpts. The CC BY-NC 4.0
+license applies only to the original elements; all underlying game source
+material remains subject to the publisher's rights described below.
+
+
+2. Game Source Material — Publisher Attribution (Not Covered by CC BY-NC 4.0)
+-----------------------------------------------------------------------------
+
+Great Western Trail: Second Edition is © 2021 Plan B Games Europe GmbH.
+EGGERTSPIELE is a brand of Plan B Games Europe GmbH.
+
+Game credits (per the official Second Edition rulebook):
+- Publisher: Plan B Games Europe GmbH / eggertspiele
+- Designer: Alexander Pfister
+- Illustrations: Chris Quilliams
+- Graphic Design: Tarek Saoudi, Stéphane Vachon
+
+All official game source material included in or derived for this repository
+remains the exclusive intellectual property of Plan B Games Europe GmbH /
+eggertspiele and their respective rights holders, and is NOT covered by the
+CC BY-NC 4.0 license. This includes, without limitation:
+- Official rulebook and appendix PDFs (`source-pdfs/GWT2e-rulebook.pdf`,
+  `source-pdfs/GWT2e-appendix.pdf`)
+- Plain-text rulebook and appendix extracts (`notes/rulebook_text.txt`,
+  `notes/appendix_text.txt`)
+- Cropped icons, building tiles, cattle cards, station master tiles, and
+  reference artwork (`assets/icons/`, `assets/tiles/`,
+  `assets/reference-images/`)
+- Game rules, terminology, iconography, and official tile descriptions
+  referenced in `build/content.json` and the compiled player aid
+
+This project is an unofficial, non-commercial fan-made teaching and player aid.
+It is not affiliated with, sponsored by, or endorsed by Plan B Games Europe
+GmbH, eggertspiele, or Alexander Pfister.
+
+
+3. Other Third-Party Material (Not Covered by CC BY-NC 4.0)
+-----------------------------------------------------------
+
+- Community 5-page guide (`source-pdfs/GWT2e-community-guide-5-pages.pdf`):
+  Included solely as a reference for cross-checking rules. It remains the
+  property of its original author and is not covered by the CC BY-NC 4.0
+  license.
+- Fonts (`assets/fonts/`): Rye and Roboto Condensed (distributed via
+  Fontsource) are licensed under the SIL Open Font License, Version 1.1
+  (OFL-1.1): https://openfontlicense.org/
