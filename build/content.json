@@ -1,0 +1,278 @@
+{
+ "icons": {},
+ "neutral": [
+  {
+   "id": "A",
+   "img": "p1_00",
+   "acts": [
+    "Discard 1 Galloway: gain $2.",
+    "Hire 1 worker.",
+    "Hire 1 more worker at +$2."
+   ]
+  },
+  {
+   "id": "B",
+   "img": "p1_01",
+   "acts": [
+    "Discard 1 Santa Gertrudis: gain $2.",
+    "Place or replace a private building: $2 per builder needed."
+   ]
+  },
+  {
+   "id": "C",
+   "img": "p1_02",
+   "acts": [
+    "Certificate +1, <i>or</i> take an objective card.",
+    "Engine forward, up to 1 space per engineer."
+   ]
+  },
+  {
+   "id": "D",
+   "img": "p1_03",
+   "acts": [
+    "Collect an outlaw bounty, <i>or</i> pay $2: engine up to 2 forward.",
+    "One single or double auxiliary action."
+   ]
+  },
+  {
+   "id": "E",
+   "img": "p1_04",
+   "acts": [
+    "Discard 1 Pineywoods: gain $2.",
+    "Buy cattle."
+   ]
+  },
+  {
+   "id": "F",
+   "img": "p1_05",
+   "acts": [
+    "Discard 2 cattle of the same breed: gain $4.",
+    "Remove a hazard: pay $7."
+   ]
+  },
+  {
+   "id": "G",
+   "img": "p1_06",
+   "acts": [
+    "Engine forward, up to 1 space per engineer.",
+    "One single or double auxiliary action."
+   ]
+  }
+ ],
+ "neutral_note": "<b>B</b> is the only neutral building that places your own buildings.",
+ "a": [
+  {
+   "id": "1a",
+   "img": "p2_00",
+   "meta": "1 builder · 1 VP · green hand",
+   "acts": [
+    "Gain $2 for each of your buildings in the woods (on a tree-icon space), this one included."
+   ]
+  },
+  {
+   "id": "2a",
+   "img": "p2_01",
+   "meta": "1 builder · 1 VP",
+   "acts": [
+    "Discard 1 Galloway: gain $4.",
+    "Buy cattle."
+   ]
+  },
+  {
+   "id": "3a",
+   "img": "p2_02",
+   "meta": "1 builder · 1 VP",
+   "acts": [
+    "Discard 2 cattle of the same breed: gain $3.",
+    "Herder 1 step forward; use that stop too."
+   ]
+  },
+  {
+   "id": "4a",
+   "img": "p2_03",
+   "meta": "2 builders · 3 VP · black hand",
+   "acts": [
+    "Remove a hazard: pay $5.",
+    "Herder up to 2 steps forward; use that stop too."
+   ]
+  },
+  {
+   "id": "5a",
+   "img": "p2_04",
+   "meta": "3 builders · 4 VP",
+   "acts": [
+    "Discard 1 card with breeding value 3: gain $7.",
+    "One single or double auxiliary action."
+   ]
+  },
+  {
+   "id": "6a",
+   "img": "p2_05",
+   "meta": "4 builders · 5 VP",
+   "acts": [
+    "Hire 1 worker for $1 less.",
+    "Engine forward, up to 1 space per engineer."
+   ]
+  },
+  {
+   "id": "7a",
+   "img": "p2_06",
+   "meta": "5 builders · 6 VP · both hands",
+   "acts": [
+    "For each pair of 1 orange + 1 green outlaw you have: certificate up to +2 <i>and</i> gain $2. Keep the outlaws."
+   ]
+  },
+  {
+   "id": "8a",
+   "img": "p2_07",
+   "meta": "5 builders · 6 VP · green hand",
+   "acts": [
+    "Collect an outlaw bounty, <i>or</i> one single or double auxiliary action.",
+    "Engine up to 2 forward."
+   ]
+  },
+  {
+   "id": "9a",
+   "img": "p2_08",
+   "meta": "7 builders · 9 VP",
+   "acts": [
+    "Engine up to 3 forward.",
+    "Extra delivery: move your engine back 1+ spaces; put a disc on a city worth no more than the spaces moved back (occupied and turnout spaces don't count). Normal city rules, no transport cost. Landed on a turnout? You may upgrade that station."
+   ]
+  },
+  {
+   "id": "10a",
+   "img": "p2_09",
+   "meta": "9 builders · 13 VP · black hand",
+   "acts": [
+    "Certificate marker as far forward as possible.",
+    "Herder up to 5 steps forward; use that stop too."
+   ]
+  },
+  {
+   "id": "11a",
+   "img": "p2_10",
+   "meta": "12 builders · 20 VP",
+   "acts": [
+    "Remove a hazard: pay $2.",
+    "Remove another hazard: pay $2."
+   ]
+  },
+  {
+   "id": "12a",
+   "img": "p2_11",
+   "meta": "4 builders · 5 VP",
+   "acts": [
+    "Gain $1 per builder you have.",
+    "Herder 1 step forward; use that stop too."
+   ]
+  }
+ ],
+ "b": [
+  {
+   "id": "1b",
+   "img": "p3_00",
+   "meta": "1 builder · 1 VP · green hand",
+   "acts": [
+    "Discard 1 objective card: certificate up to +2.",
+    "Engine 1 space back and gain $3."
+   ]
+  },
+  {
+   "id": "2b",
+   "img": "p3_01",
+   "meta": "1 builder · 1 VP",
+   "acts": [
+    "Discard 1 Santa Gertrudis: engine up to 2 forward.",
+    "Discard 1 Criollo: gain $2."
+   ]
+  },
+  {
+   "id": "3b",
+   "img": "p3_02",
+   "meta": "2 builders · 3 VP",
+   "acts": [
+    "One single or double auxiliary action.",
+    "Herder 1 step forward; use that stop too."
+   ]
+  },
+  {
+   "id": "4b",
+   "img": "p3_03",
+   "meta": "2 builders · 3 VP · black hand",
+   "acts": [
+    "Draw up to 1 card per cowboy you have, then discard as many as you drew.",
+    "Herder up to 3 steps forward; use that stop too."
+   ]
+  },
+  {
+   "id": "5b",
+   "img": "p3_04",
+   "meta": "3 builders · 4 VP",
+   "acts": [
+    "Discard 1 Pineywoods: certificate up to +2.",
+    "Gain $1 per engineer you have."
+   ]
+  },
+  {
+   "id": "6b",
+   "img": "p3_05",
+   "meta": "4 builders · 5 VP",
+   "acts": [
+    "Copy the local actions of one adjacent building tile: neutral, yours or anyone's, with no location or empty space between. You can't use the same building (same number and letter) twice in one turn."
+   ]
+  },
+  {
+   "id": "7b",
+   "img": "p3_06",
+   "meta": "5 builders · 6 VP · both hands",
+   "acts": [
+    "Engine forward, up to 1 space per building of yours in the woods (on a tree-icon space), this one included."
+   ]
+  },
+  {
+   "id": "8b",
+   "img": "p3_07",
+   "meta": "6 builders · 8 VP",
+   "acts": [
+    "Discard any 1 cattle card: gain $6 <i>and</i> an objective card straight into your hand."
+   ]
+  },
+  {
+   "id": "9b",
+   "img": "p3_08",
+   "meta": "6 builders · 8 VP",
+   "acts": [
+    "Upgrade one train station anywhere behind your engine, by the usual rules."
+   ]
+  },
+  {
+   "id": "10b",
+   "img": "p3_09",
+   "meta": "8 builders · 11 VP · black hand",
+   "acts": [
+    "Gain $4.",
+    "Engine up to 4 forward.",
+    "Herder up to 4 steps forward; use that stop too."
+   ]
+  },
+  {
+   "id": "11b",
+   "img": "p3_10",
+   "meta": "5 builders · 10 VP",
+   "acts": [
+    "Engine forward, up to 1 space per hazard tile you've collected."
+   ]
+  },
+  {
+   "id": "12b",
+   "img": "p3_11",
+   "meta": "3 builders · 4 VP",
+   "acts": [
+    "Gain $2 per station with your disc.",
+    "Gain 1 exchange token."
+   ]
+  }
+ ],
+ "priv_note": ""
+}

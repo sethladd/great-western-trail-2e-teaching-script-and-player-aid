@@ -1,0 +1,343 @@
+[
+ {
+  "name": "p1_00",
+  "page": 1,
+  "rect": [
+   11,
+   231,
+   120,
+   340
+  ],
+  "text": "1. Discard exactly one \u201cGalloway\u201d cattle card and gain 2 Dollars. 2. Hire one worker for that worker\u2019s hiring cost. 3. Hire another worker. The hiring cost is increased by 2. See page 13 for details."
+ },
+ {
+  "name": "p1_01",
+  "page": 1,
+  "rect": [
+   11,
+   362,
+   120,
+   471
+  ],
+  "text": "1. E O S 2. M h S 1. Discard exactly one \u201cSanta Gertrudis\u201d cattle card and gain 2 Dollars. 2. Place one of your private buildings. Pay 2 Dollars for each builder needed. See page 16 for details. 1 : 1 C 2 1"
+ },
+ {
+  "name": "p1_02",
+  "page": 1,
+  "rect": [
+   391,
+   362,
+   500,
+   471
+  ],
+  "text": "1. EITHER move your certificate marker one space forward OR gain one objective card. See pages 12 OR 15 for details. 2. Move your engine up to as many spaces forward as you have engineers. See page 14 for details."
+ },
+ {
+  "name": "p1_03",
+  "page": 1,
+  "rect": [
+   11,
+   493,
+   120,
+   602
+  ],
+  "text": "1. D g 2. B S 1. EITHER remove one outlaw tile and gain the bonus OR pay 2 Dollars and move your engine up to 2 spaces forward. See pages 14 OR 17 for details. 2. Perform one single or one double auxiliary action. See page 16 for details. E 2 1"
+ },
+ {
+  "name": "p1_04",
+  "page": 1,
+  "rect": [
+   391,
+   493,
+   500,
+   602
+  ],
+  "text": "1. Discard exactly one \u201cPineywoods\u201d cattle card and gain 2 Dollars. 2. Buy cattle from the cattle market. See page 13 for details."
+ },
+ {
+  "name": "p1_05",
+  "page": 1,
+  "rect": [
+   11,
+   623,
+   120,
+   732
+  ],
+  "text": "1. Discard exactly 2 cattle cards of the same type and gain 4 Dollars. 2. Remove a hazard tile for 7 Dollars. See page 17 for details. 1. M h S 2. P S : 1 G 2 1"
+ },
+ {
+  "name": "p1_06",
+  "page": 1,
+  "rect": [
+   391,
+   623,
+   500,
+   732
+  ],
+  "text": "1. Move your engine up to as many spaces forward as you have engineers. See page 14 for details. 2. Perform one single or one double auxiliary action. See page 16 for details."
+ },
+ {
+  "name": "p2_00",
+  "page": 2,
+  "rect": [
+   33,
+   86,
+   142,
+   195
+  ],
+  "text": "Gain 2 Dollars for each of your private building tiles hat is located in the woods. A building tile is in the woods if it was placed on a building space with a tree icon. f your private building tile \u201c1a\u201d is located in the woods tself, it counts in like manner."
+ },
+ {
+  "name": "p2_01",
+  "page": 2,
+  "rect": [
+   535,
+   86,
+   644,
+   195
+  ],
+  "text": "1. Discard exactly one \u201cGalloway\u201d cattle card and gain 4 Dollars. 2. Buy cattle from the cattle market. See page 13 for details."
+ },
+ {
+  "name": "p2_02",
+  "page": 2,
+  "rect": [
+   33,
+   216,
+   142,
+   326
+  ],
+  "text": "1. Remove a hazard tile for 5 Dollars. 2. Move your herder up to 2 steps forward along the trail. On the newly reached location, perform phase B again. 1. Discard exactly 2 cattle cards of the same type and gain 3 Dollars. 2. Move your herder 1 step forward along the trail. On the newly reached location, perform phase B again. 2 4a 3 2 2 1"
+ },
+ {
+  "name": "p2_03",
+  "page": 2,
+  "rect": [
+   283,
+   216,
+   392,
+   326
+  ],
+  "text": "1. Remove a hazard tile for 5 Dollars. 2. Move your herder up to 2 steps forward along the trail. On the newly reached location, perform phase B again. 1. Discard exactly one cattle card with a breeding value of 3 and gain 7 Dollars. 2. Perform one single or one double auxiliary action. 5a 3 4 2 1"
+ },
+ {
+  "name": "p2_04",
+  "page": 2,
+  "rect": [
+   537,
+   216,
+   646,
+   326
+  ],
+  "text": ". Discard exactly one cattle card with a breeding value of 3 and gain 7 Dollars. . Perform one single or one double auxiliary action."
+ },
+ {
+  "name": "p2_05",
+  "page": 2,
+  "rect": [
+   33,
+   347,
+   142,
+   456
+  ],
+  "text": "1. Hire one worker. The hiring cost is reduced by 1. See page 13 for details. 2. Move your engine up to as many spaces forward as you have engineers. For each pair consisting of 1 orange and 1 green outlaw tile that you have collected: move your certificate marker up to 2 spaces forward AND gain 2 Dollars. (You do not dispose of your outlaw tiles.) 2 + : 7a 5 6"
+ },
+ {
+  "name": "p2_06",
+  "page": 2,
+  "rect": [
+   285,
+   347,
+   394,
+   456
+  ],
+  "text": "For each pair consisting of 1 orange and 1 green outlaw tile that you have ollected: move your certificate marker up to 2 spaces forward AND gain 2 Dollars. (You do not dispose of your outlaw tiles.) 1. EITHER remove one outlaw tile and gain the bonus OR perform one single or one double auxiliary action. 2. Move your engine up to 2 spaces forward. 2 8a 5 6 2 1"
+ },
+ {
+  "name": "p2_07",
+  "page": 2,
+  "rect": [
+   536,
+   347,
+   645,
+   456
+  ],
+  "text": "1. EITHER remove one outlaw tile and gain the bonus OR perform one single or one double auxiliary action. 2. Move your engine up to 2 spaces forward."
+ },
+ {
+  "name": "p2_08",
+  "page": 2,
+  "rect": [
+   33,
+   477,
+   142,
+   586
+  ],
+  "text": "1. Move your engine up to 3 spaces forward. 2. Perform an extraordinary delivery: First, move your engine one or more spaces backwards. Then choo than the number of spaces that you just moved your engine backwards (occupied spaces and turnout s As usual, you may not choose any city crest that already has one of your discs on its city space (except usual rules, place one of your player discs from your player board onto the chosen city space. If this tr You do not have to pay any transport costs, however. If your engine has landed on a turnout space, yo the usual rules (see page 14 for details). Then this local action ends."
+ },
+ {
+  "name": "p2_09",
+  "page": 2,
+  "rect": [
+   32,
+   608,
+   141,
+   717
+  ],
+  "text": "1. Remove a hazard tile for 2 Dollars. 2. Remove another hazard tile for 2 Dollars. 1. Move your certificate marker as far forward as possible. 2. Move your herder up to 5 steps forward along the trail. On the newly reached location, perform phase B again. 12 12 20 20 11 11a 2 1"
+ },
+ {
+  "name": "p2_10",
+  "page": 2,
+  "rect": [
+   284,
+   608,
+   393,
+   717
+  ],
+  "text": "1. Remove a hazard tile for 2 Dollars. 2. Remove another hazard tile for 2 Dollars. 1. Gain as many Dollars as you have builders in your builder row. 2. Move your herder 1 step forward along the trail. On the newly reached location, perform phase B again. : 1 4 5 12 12a 2 1"
+ },
+ {
+  "name": "p2_11",
+  "page": 2,
+  "rect": [
+   537,
+   608,
+   646,
+   717
+  ],
+  "text": ". Gain as many Dollars as you have builders in your builder row. . Move your herder 1 step forward along the trail. On the newly reached location, perform phase B again."
+ },
+ {
+  "name": "p3_00",
+  "page": 3,
+  "rect": [
+   11,
+   86,
+   120,
+   195
+  ],
+  "text": "1. Discard exactly one \u201cSanta Gertrudis\u201d cattle card and move your engine up to 2 spaces forward. 2. Discard exactly one \u201cCriollo\u201d cattle card and gain 2 Dollars. 1. Discard exactly one objective card and move your certificate marker up to 2 spaces forward. 2. Move your engine 1 space backwards and gain 3 Dollars. 2 2b 1 1 2 1"
+ },
+ {
+  "name": "p3_01",
+  "page": 3,
+  "rect": [
+   265,
+   86,
+   374,
+   195
+  ],
+  "text": "1. Discard exactly one \u201cSanta Gertrudis\u201d cattle card and move your engine up to 2 spaces forward. 2. Discard exactly one \u201cCriollo\u201d cattle card and gain 2 Dollars. 1. Perform one single or one double auxiliary action. 2. Move your herder 1 step forward along the trail. On the newly reached location, perform phase B again. 1 3b 2 3 2 1"
+ },
+ {
+  "name": "p3_02",
+  "page": 3,
+  "rect": [
+   517,
+   86,
+   626,
+   195
+  ],
+  "text": "1. Perform one single or one double auxiliary action. 2. Move your herder 1 step forward along the trail. On the newly reached location, perform phase B again."
+ },
+ {
+  "name": "p3_03",
+  "page": 3,
+  "rect": [
+   11,
+   216,
+   120,
+   326
+  ],
+  "text": "1. Discard exactly one \u201cPineywoods\u201d cattle card and move your certificate marker up to 2 spaces forward. 2. Gain as many Dollars as you have engineers in your engineer row. 1. Draw up to as many cards from your personal draw stack as you have cowboys in your cowboy row. Then discard as many cards as you drew. 2. Move your herder up to 3 steps forward along the trail. On the newly reached location, perform phase B again. 2 : 5b 3 4 2 1"
+ },
+ {
+  "name": "p3_04",
+  "page": 3,
+  "rect": [
+   265,
+   216,
+   374,
+   326
+  ],
+  "text": "1. Discard exactly one \u201cPineywoods\u201d cattle card and move your certificate marker up to 2 spaces forward. 2. Gain as many Dollars as you have engineers in your engineer row. Copy the local actions of one adjacent building tile. That building tile may be neutral or may belong to you or another player. Adjacent means in this context that there may not be any other location nor any empty space in between. By using this building, you may not perform the same actions of the same building (same number and letter) 6b 4 5"
+ },
+ {
+  "name": "p3_05",
+  "page": 3,
+  "rect": [
+   517,
+   216,
+   626,
+   326
+  ],
+  "text": "Copy the local actions of one adjacent building tile. That building tile may be neutral or may belong to you or another player. Adjacent means in this context that there may not be any other location nor any empty space in between. may not perform the same g (same number and letter)"
+ },
+ {
+  "name": "p3_06",
+  "page": 3,
+  "rect": [
+   11,
+   347,
+   120,
+   456
+  ],
+  "text": "Move your engine up to as many spaces forward as you have private building tiles located in the woods. A building tile is in the woods if it was placed on a building space with a tree icon. If your private building tile \u201c7b\u201d is located in the woods itself, it counts in like manner."
+ },
+ {
+  "name": "p3_07",
+  "page": 3,
+  "rect": [
+   11,
+   477,
+   120,
+   586
+  ],
+  "text": "According to the usual rules, upgrade one train station anywhere on the railroad track behind your engine. Discard one cattle card of any type, gain 6 Dollars AND gain one objective card, but add this objective card directly to your hand. 9b 6 8 1"
+ },
+ {
+  "name": "p3_08",
+  "page": 3,
+  "rect": [
+   265,
+   477,
+   374,
+   586
+  ],
+  "text": "According to the usual rules, upgrade one train station anywhere on the railroad rack behind your engine. 1. Gain 4 Dollars. 2. Move your engine up to 4 spaces forward. 3. Move your herder up to 4 steps forward along the trail. On the newly reached location, perform phase B again. 4 4 8 11 11 10 10b 3 2 1"
+ },
+ {
+  "name": "p3_09",
+  "page": 3,
+  "rect": [
+   517,
+   477,
+   626,
+   586
+  ],
+  "text": "1. Gain 4 Dollars. 2. Move your engine up to 4 spaces forward. 3. Move your herder up to 4 steps forward along the trail. On the newly reached location, perform phase B again."
+ },
+ {
+  "name": "p3_10",
+  "page": 3,
+  "rect": [
+   11,
+   608,
+   120,
+   717
+  ],
+  "text": "Move your engine up to as many spaces forward as you have hazard tiles collected. 1. Gain 2 Dollars for every station space that has your disc on it. 2. Gain 1 exchange token. 12 12b 3 : 4 2 1"
+ },
+ {
+  "name": "p3_11",
+  "page": 3,
+  "rect": [
+   265,
+   608,
+   374,
+   717
+  ],
+  "text": "1. Gain 2 Dollars for every station space that has your disc on it. 2. Gain 1 exchange token."
+ }
+]

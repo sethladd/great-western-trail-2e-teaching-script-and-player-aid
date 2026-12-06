@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+.zed/
+*.swp
+*.swo
+*~
+
+# Python
+# Note: Do NOT ignore build/ — it contains the project's scripts, content, and page templates.
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node (in case @fontsource packages are installed locally)
+node_modules/
+npm-debug.log*
+
+# Playwright & render previews
+.playwright/
+playwright-report/
+test-results/
+out[0-9]*.png
+
+# Logs, temp files, and local env
+*.log
+*.tmp
+*.bak
+.env
+.env.local
+.env.*.local
+
+# Optional project-specific ignores (uncomment as needed):
+# build/aid.html        # Generated (~2.9 MB) HTML produced by build/build.py
+# source-pdfs/          # Official rulebook/appendix PDFs (~20 MB; useful to exclude for public repos)
+# output/*.pdf          # Compiled player aid PDF produced by build/render.py
