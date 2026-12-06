@@ -12,6 +12,7 @@ A 25–30 minute teaching script and printable 6-page player aid for *Great West
   - `crops.json` + `crop.py` – where each icon was cropped from the rulebook
 - [assets/](assets/) – cropped icons, building tiles, cattle/station master/objective images, and fonts (Rye, Roboto Condensed; SIL OFL-1.1)
 - [notes/](notes/) – build notes and plain-text extracts of the rulebook and appendix
+- [.agents/skills/board-game-teaching-script/](.agents/skills/board-game-teaching-script/SKILL.md) & [AGENTS.md](AGENTS.md) – agent skill and repository rule ensuring all enhancements to the teaching script follow the `board-game-teaching-script` workflow
 - [LICENSE](LICENSE) – licensing and publisher attribution
 
 ## Rebuilding the aid
