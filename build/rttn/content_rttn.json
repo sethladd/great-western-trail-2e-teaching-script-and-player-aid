@@ -1,0 +1,44 @@
+{
+  "overrides": {
+    "9a": {
+      "acts": [
+        "Engine up to 3 forward.",
+        "Extra delivery: move your engine back 1+ spaces; put a disc on a city (strip, or northern big town with your branchlet) worth no more than the spaces moved back (occupied and turnout spaces don't count). Normal city rules, no transport cost. Landed on a turnout? You may upgrade that station."
+      ]
+    },
+    "9b": {
+      "acts": [
+        "Upgrade one train station anywhere on the main railroad track behind your engine, by the usual rules (cannot upgrade northern station towns)."
+      ]
+    },
+    "12b": {
+      "acts": [
+        "Gain $2 per station with your disc (main track and northern stations).",
+        "Gain 1 exchange token."
+      ]
+    }
+  },
+  "a_extra": [
+    {
+      "id": "13a",
+      "img": "rttn:b13a",
+      "meta": "2 builders · 3 VP",
+      "acts": [
+        "One single auxiliary action.",
+        "Certificate +1.",
+        "Place 1 branchlet (no auxiliary cost; pay space cost if any)."
+      ]
+    }
+  ],
+  "b_extra": [
+    {
+      "id": "13b",
+      "img": "rttn:b13b",
+      "meta": "2 builders · 3 VP",
+      "acts": [
+        "Certificate +1 for each cleared bell space on your auxiliary add-on.",
+        "Place 1 branchlet (no auxiliary cost; pay space cost if any)."
+      ]
+    }
+  ]
+}
